@@ -90,7 +90,7 @@
   <div class="wrap">
     <span class="page-hero-label">Exploitable Results</span>
     <h1 class="page-hero-title">Key Exploitable Results</h1>
-    <p class="page-hero-sub">Seven documented Key Exploitable Results from the iDT4GDC project — ranging from validated prototypes to production-ready components targeting the global data centre sustainability market.</p>
+    <p class="page-hero-sub">Seven documented Key Exploitable Results from the iDT4GDC project — ranging from laboratory prototypes to deployable components (TRL 3–6 today) targeting the global data centre sustainability market.</p>
   </div>
 </div>
 
@@ -105,12 +105,12 @@
           <div class="ker-hdr-text">
             <div class="ker-hdr-id">KEY EXPLOITABLE RESULT 1</div>
             <div class="ker-hdr-title">Energy Source Optimisation Engine</div>
-            <div class="ker-hdr-wp">AI-driven energy source selection with real-time grid signal integration</div>
+            <div class="ker-hdr-wp">Carbon- and cost-aware scheduling of compute tasks across sites and time · Lead: Innova Integra · TRL 5 → 7</div>
           </div>
         </div>
         <div class="ker-card-body">
           <div>
-            <p class="ker-desc">A hybrid scheduling engine that dynamically selects energy sources for data centre operations based on real-time grid signals, carbon intensity data, and renewable availability. The engine continuously balances operational SLAs against energy cost and carbon footprint, enabling data centres to minimise their environmental impact without compromising performance.</p>
+            <p class="ker-desc">A middleware that schedules compute workloads to data centre locations, machines and time slots using energy availability forecasts, task requirements and the available infrastructure. It combines a CP-SAT constraint solver with a deep learning scheduler and can sit in front of existing schedulers or connect to digital twins such as ExaDigiT. The full library is available for commercial licensing; a feature-limited open-source version for non-commercial use is planned after the project.</p>
           </div>
           <div class="ker-sidebar">
             <div class="ks-block">
@@ -128,12 +128,12 @@
           <div class="ker-hdr-text">
             <div class="ker-hdr-id">KEY EXPLOITABLE RESULT 2</div>
             <div class="ker-hdr-title">Green Energy Forecasting Module</div>
-            <div class="ker-hdr-wp">Advanced AI forecasting for renewable energy availability prediction</div>
+            <div class="ker-hdr-wp">Forecasts of green energy availability, grid carbon intensity and prices · Lead: Innova Integra · TRL 4 → 7</div>
           </div>
         </div>
         <div class="ker-card-body">
           <div>
-            <p class="ker-desc">An advanced deep learning forecasting system that predicts renewable energy availability hours ahead, enabling workload scheduling to be aligned with green energy windows. Integrates weather data, historical grid mix, and seasonal patterns to support proactive carbon-aware scheduling decisions and help data centres shift operations toward renewable energy sources.</p>
+            <p class="ker-desc">A forecasting module that combines weather data, national grid generation and carbon-intensity data, local solar production and carbon-offset prices. Four deep learning models (RNN, TCN, N-BEATS and Temporal Fusion Transformer) were compared; forecasts are produced up to 24 hours ahead in 30-minute steps and feed the scheduler, together with a battery model that decides when on-site storage charges and discharges.</p>
           </div>
           <div class="ker-sidebar">
             <div class="ks-block">
@@ -151,12 +151,12 @@
           <div class="ker-hdr-text">
             <div class="ker-hdr-id">KEY EXPLOITABLE RESULT 3</div>
             <div class="ker-hdr-title">Dynamic Energy Pricing Mechanism</div>
-            <div class="ker-hdr-wp">AI-driven compute-job pricing aligned with real-time energy costs</div>
+            <div class="ker-hdr-wp">Auction-based, market-driven allocation of compute slots · Lead: Innova Integra · TRL 3 → 6</div>
           </div>
         </div>
         <div class="ker-card-body">
           <div>
-            <p class="ker-desc">An AI engine that dynamically adjusts pricing for compute jobs based on real-time energy cost and carbon intensity. By creating market incentives aligned with green energy availability, it enables colocation operators and cloud platforms to transparently charge customers more for carbon-intensive compute and less during renewable windows — creating a market mechanism for demand shifting.</p>
+            <p class="ker-desc">An online auction in which autonomous agents bid for data centre slots on behalf of customers, using a rolling auction to schedule tasks in live environments. Seven bidding strategies are implemented, from standard strategies such as cost-plus, opportunistic and carbon-aware bidding to agents trained with reinforcement learning. The mechanism can replace centralised scheduling and makes low-carbon, low-cost periods financially attractive.</p>
           </div>
           <div class="ker-sidebar">
             <div class="ks-block">
@@ -174,12 +174,12 @@
           <div class="ker-hdr-text">
             <div class="ker-hdr-id">KEY EXPLOITABLE RESULT 4</div>
             <div class="ker-hdr-title">Hardware Optimisation Engine</div>
-            <div class="ker-hdr-wp">Dynamic workload-to-hardware allocation for maximum energy efficiency</div>
+            <div class="ker-hdr-wp">Runtime routing of workloads across CPU, GPU and FPGA · Lead: BitNet · TRL 5 → 8</div>
           </div>
         </div>
         <div class="ker-card-body">
           <div>
-            <p class="ker-desc">An intelligent hardware allocation engine that dynamically maps compute workloads to the most energy-efficient hardware resources available. By considering thermal state, current power draw, and workload characteristics, it minimises cooling overhead and power consumption per compute job without impacting performance SLAs. Supports heterogeneous hardware environments including CPUs, GPUs, and specialised AI accelerators.</p>
+            <p class="ker-desc">A heterogeneous compute allocation library with a common API for x86 CPU, CUDA-enabled GPU and FPGA (OpenCL / Xilinx Vitis) execution. Workload profiling and dynamic scheduling pick the hardware for each job by latency, throughput and energy targets, without changes to the application code. In tests, FPGA inference for a fraud-detection workload ran 27.5× faster than the CPU baseline, and routing inference between FPGA and GPU saved 20–30% energy per inference.</p>
           </div>
           <div class="ker-sidebar">
             <div class="ks-block">
@@ -197,12 +197,12 @@
           <div class="ker-hdr-text">
             <div class="ker-hdr-id">KEY EXPLOITABLE RESULT 5</div>
             <div class="ker-hdr-title">Integrated System Demonstrator</div>
-            <div class="ker-hdr-wp">Vendor-independent cross-vendor interoperability showcase</div>
+            <div class="ker-hdr-wp">Reference demonstrator integrating the iDT4GDC components · All partners · TRL 4 → 7</div>
           </div>
         </div>
         <div class="ker-card-body">
           <div>
-            <p class="ker-desc">A comprehensive system demonstration that validates the full iDT4GDC stack operating across heterogeneous, multi-vendor data centre hardware. It serves as the reference implementation proving that the open API ecosystem functions across real-world diverse infrastructure environments, and provides reference architecture documentation for third-party adopters.</p>
+            <p class="ker-desc">A vendor-independent demonstrator that combines data-centre telemetry, digital twin context and the energy and AI analytics of the project in one user-facing environment. It serves as a reference architecture for commercial deployments and for consulting on adoption, and is jointly owned by the consortium partners.</p>
           </div>
           <div class="ker-sidebar">
             <div class="ks-block">
@@ -220,12 +220,12 @@
           <div class="ker-hdr-text">
             <div class="ker-hdr-id">KEY EXPLOITABLE RESULT 6</div>
             <div class="ker-hdr-title">iDT4GDC Backend &amp; DCIM Digital Twin Integration</div>
-            <div class="ker-hdr-wp">Production-ready open-source backend — the technology foundation</div>
+            <div class="ker-hdr-wp">Open-source backend and DCIM–digital twin integration · Lead: Innova Integra · TRL 6 → 8</div>
           </div>
         </div>
         <div class="ker-card-body">
           <div>
-            <p class="ker-desc">The production-ready core backend platform that underpins the entire iDT4GDC system. Implemented as an open-source component with dual licensing (community + commercial), it provides the API gateway, data management layer, and DCIM digital twin integration that all other components depend on. Deployed via containerised infrastructure for maximum portability across environments.</p>
+            <p class="ker-desc">The core backend platform that underpins the iDT4GDC system. Released as open source on GitHub under the MIT licence (<a href="https://github.com/innovaintegra/idt4gdc-platform" target="_blank" rel="noopener noreferrer">idt4gdc-platform</a>, <a href="https://github.com/innovaintegra/idt4gdc-digital-twins" target="_blank" rel="noopener noreferrer">idt4gdc-digital-twins</a>), it provides the API gateway, data management layer, and DCIM digital twin integration that all other components depend on. Deployed via containerised infrastructure for maximum portability across environments.</p>
           </div>
           <div class="ker-sidebar">
             <div class="ks-block">
@@ -243,12 +243,12 @@
           <div class="ker-hdr-text">
             <div class="ker-hdr-id">KEY EXPLOITABLE RESULT 7</div>
             <div class="ker-hdr-title">Integrated Dashboard</div>
-            <div class="ker-hdr-wp">Unified real-time visualisation across power, cooling, workloads, and carbon KPIs</div>
+            <div class="ker-hdr-wp">Unified visualisation of power, utilisation, digital twin and carbon views · Lead: BitNet · TRL 6 → 8</div>
           </div>
         </div>
         <div class="ker-card-body">
           <div>
-            <p class="ker-desc">A production-ready integrated dashboard providing unified real-time and historical views of power consumption, cooling performance, workload distribution, and sustainability KPIs. Designed for data centre operations teams, sustainability managers, and executive reporting, it consolidates previously siloed data into a single actionable interface with carbon benchmarking capabilities and role-based views.</p>
+            <p class="ker-desc">An integrated dashboard that brings together real-time and historical telemetry, power and utilisation data, digital twin navigation from data centre to room, rack and server, analytics and estimated CO₂e emissions per asset. It offers views for operations, management and R&amp;D teams and builds on a dashboard framework BitNet uses in its commercial work.</p>
           </div>
           <div class="ker-sidebar">
             <div class="ks-block">
@@ -275,7 +275,7 @@
     <div class="footer-col"><h4>Resources</h4><ul><li><a href="achievements.html">Deliverables</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://itea4.org/project/idt4gdc.html" target="_blank" rel="noopener">ITEA4 Page ↗</a></li></ul></div>
   </div>
   <div class="footer-bottom">
-    <p class="footer-disclaimer">© 2026 iDT4GDC Consortium. Co-funded under EUREKA ITEA4 (SUS2022-042). Views expressed are those of the consortium and do not represent EUREKA or national funding agencies.</p>
+    <p class="footer-disclaimer">© 2026 iDT4GDC Consortium. iDT4GDC (SUS2022-042) is an ITEA4 project within the Eureka Clusters programme, funded nationally by TÜBİTAK (Türkiye) and UK Research and Innovation (United Kingdom). Project leader: Marco Tiemann (Innova Integra Ltd., United Kingdom). The views expressed are those of the consortium and do not represent Eureka, ITEA4 or the national funding agencies.</p>
     <span class="footer-id">iDT4GDC · SUS2022-042</span>
   </div>
 </footer>

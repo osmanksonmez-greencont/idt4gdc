@@ -8,7 +8,7 @@ iDT4GDC combines AI/ML optimisation, digital twin simulation, and real-time ener
 
 - **Programme:** EUREKA ITEA4
 - **Project No.:** SUS2022-042
-- **Duration:** 36 months (2023–2026)
+- **Duration:** 36 months (January 2024 – December 2026)
 - **ITEA4 Page:** https://itea4.org/project/idt4gdc.html
 
 ## Consortium

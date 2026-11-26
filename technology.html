@@ -178,7 +178,7 @@
       <div class="prob-side">
         <div class="ps-title">❌ Today's Challenges</div>
         <ul class="ps-list">
-          <li class="ps-item"><span class="ps-dot"></span><strong>Data centres consume 2–3% of global electricity</strong> with demand accelerating due to AI and cloud growth.</li>
+          <li class="ps-item"><span class="ps-dot"></span><strong>Data centres consumed about 1.5% of global electricity in 2024</strong>, with demand accelerating due to AI and cloud growth.</li>
           <li class="ps-item"><span class="ps-dot"></span><strong>Siloed management tools</strong> handle cooling, power, and compute in isolation with no unified view.</li>
           <li class="ps-item"><span class="ps-dot"></span><strong>Vendor lock-in</strong> through proprietary APIs prevents cross-system optimisation.</li>
           <li class="ps-item"><span class="ps-dot"></span><strong>PUE-only focus</strong> ignores carbon source; Carbon Usage Effectiveness (CUE) is unmeasured.</li>
@@ -189,8 +189,8 @@
         <div class="ps-title">✓ The iDT4GDC Solution</div>
         <ul class="ps-list">
           <li class="ps-item"><span class="ps-dot"></span><strong>Unified AI platform</strong> connecting cooling, power, compute, workloads, and sustainability KPIs.</li>
-          <li class="ps-item"><span class="ps-dot"></span><strong>Open architecture</strong> with standard REST APIs enabling any vendor to integrate.</li>
-          <li class="ps-item"><span class="ps-dot"></span><strong>Real-time digital twin</strong> physics-based simulation for predictive, proactive management.</li>
+          <li class="ps-item"><span class="ps-dot"></span><strong>Open architecture</strong> built from open-source components, with a unified REST API for integration.</li>
+          <li class="ps-item"><span class="ps-dot"></span><strong>Digital twin simulation</strong> (ExaDigiT with OpenDCIM) to test changes before applying them to live infrastructure.</li>
           <li class="ps-item"><span class="ps-dot"></span><strong>CUE + renewable integration</strong> — not just efficiency but climate neutrality as the target.</li>
           <li class="ps-item"><span class="ps-dot"></span><strong>AI/ML-driven decisions</strong> from intelligent workload scheduling to dynamic energy pricing.</li>
         </ul>
@@ -213,49 +213,49 @@
         <div class="innov-num">01</div>
         <span class="innov-icon">🔮</span>
         <div class="innov-title">Open Digital Twin Architecture</div>
-        <div class="innov-desc">Real-time physics-based simulation of thermal dynamics, power distribution, and compute layers in a unified, vendor-agnostic platform. Connects physical infrastructure to its digital counterpart with sub-second update cycles.</div>
+        <div class="innov-desc">Integrates the open-source ExaDigiT digital twin with the OpenDCIM infrastructure management system, so operators can simulate workloads, power and cooling and compare configurations before changing real infrastructure.</div>
       </div>
       <div class="innov-card">
         <div class="innov-num">02</div>
         <span class="innov-icon">🧠</span>
         <div class="innov-title">AI/ML-Driven Scheduling</div>
-        <div class="innov-desc">Constraint-based solvers, deep neural networks, and reinforcement learning jointly optimise workload placement decisions in real time. Balances performance SLAs with energy cost and carbon intensity simultaneously.</div>
+        <div class="innov-desc">A CP-SAT constraint solver and a deep learning scheduler assign compute tasks to sites, machines and time slots. Scheduling balances execution-time requirements with energy cost and grid carbon intensity.</div>
       </div>
       <div class="innov-card">
         <div class="innov-num">03</div>
         <span class="innov-icon">☀️</span>
         <div class="innov-title">Green Energy Forecasting</div>
-        <div class="innov-desc">Advanced deep learning forecasting models predict renewable energy availability hours ahead, enabling proactive carbon-aware workload scheduling. Integrates grid carbon intensity signals for real-time decisions.</div>
+        <div class="innov-desc">Deep learning models (RNN, TCN, N-BEATS and Temporal Fusion Transformer) forecast solar generation, grid carbon intensity and prices up to 24 hours ahead in 30-minute steps, feeding carbon-aware scheduling.</div>
       </div>
       <div class="innov-card">
         <div class="innov-num">04</div>
         <span class="innov-icon">💹</span>
         <div class="innov-title">Dynamic Energy Pricing</div>
-        <div class="innov-desc">An AI-driven pricing engine aligns compute-job pricing with real-time energy costs and carbon intensity. Creates market incentives for customers to shift workloads to green energy windows automatically.</div>
+        <div class="innov-desc">An auction mechanism in which software agents bid for compute slots on behalf of customers. Seven bidding strategies, from standard strategies to reinforcement-learning agents, reward scheduling work into low-carbon, low-cost periods.</div>
       </div>
       <div class="innov-card">
         <div class="innov-num">05</div>
         <span class="innov-icon">🖥️</span>
         <div class="innov-title">Hardware-Aware Workload Placement</div>
-        <div class="innov-desc">Dynamically maps AI training, HPC, and cloud workloads to the most energy-efficient hardware. Considers thermal state, power draw, and workload characteristics to minimise cooling overhead per job.</div>
+        <div class="innov-desc">A library that routes each workload to CPU, GPU or FPGA at runtime based on latency, throughput and energy targets, using CUDA, RAPIDS, OpenCL and Xilinx Vitis backends. Early tests showed 20–30% energy savings per inference.</div>
       </div>
       <div class="innov-card">
         <div class="innov-num">06</div>
         <span class="innov-icon">🔗</span>
         <div class="innov-title">Cross-Vendor Interoperability</div>
-        <div class="innov-desc">Open REST APIs enable any DCIM, BMS, cooling controller, or cloud orchestrator to integrate without proprietary adapters. No vendor lock-in — works across heterogeneous hardware environments.</div>
+        <div class="innov-desc">A unified REST API (FastAPI) exposes all platform functions, and reference integrations connect the platform to OpenDCIM and the ExaDigiT digital twin. Built from open-source components to avoid vendor lock-in.</div>
       </div>
       <div class="innov-card">
         <div class="innov-num">07</div>
         <span class="innov-icon">🌿</span>
         <div class="innov-title">EU Green Deal Alignment</div>
-        <div class="innov-desc">Built-in compliance with Climate-Neutral Data Centre Pact commitments, ETSI EN 303 470 standards, and EU sustainability reporting frameworks. Supports Taxonomy Regulation disclosures.</div>
+        <div class="innov-desc">Designed around the five pillars of the EU Climate Neutral Data Centre Pact. Reports energy and carbon indicators such as PUE, CUE, Renewable Energy Factor (REF), Energy Reuse Factor (ERF) and CO₂e savings.</div>
       </div>
       <div class="innov-card" style="background:linear-gradient(135deg,var(--green-bg),var(--teal-bg)); border-color:var(--green-border);">
         <div class="innov-num" style="color:var(--teal);">KEY</div>
         <span class="innov-icon">🏆</span>
         <div class="innov-title" style="color:var(--navy);">Open-Source Foundation</div>
-        <div class="innov-desc">Dual licensing model (community + commercial) lowers adoption barriers while enabling sustainable business models. Community-driven innovation accelerates development beyond the consortium.</div>
+        <div class="innov-desc">The backend platform and digital twin deployments are released on GitHub under the MIT licence. Advanced optimisation modules are offered under commercial licences, with feature-limited open-source versions planned after the project.</div>
       </div>
     </div>
   </div>
@@ -288,7 +288,7 @@
             <span style="font-size:1.25rem;">🔮</span>
             <div>
               <div style="font-family:var(--font-d);font-weight:600;font-size:.9375rem;color:var(--navy);margin-bottom:.25rem;">Digital Twin Engine (WP2)</div>
-              <div style="font-size:.8125rem;color:var(--text-light);line-height:1.55;">Physics-based real-time simulation of the full data centre</div>
+              <div style="font-size:.8125rem;color:var(--text-light);line-height:1.55;">Workload, power and cooling simulation with ExaDigiT, linked to OpenDCIM</div>
             </div>
           </div>
           <div style="display:flex; gap:1rem; align-items:flex-start;">
@@ -313,7 +313,7 @@
           <div class="stack-arrow">↕</div>
           <div class="stack-layer sl-1">🏗️ Physical Infrastructure (Any Vendor)</div>
         </div>
-        <div style="margin-top:1.5rem; font-size:.75rem; color:var(--text-light);">Open REST APIs at every layer</div>
+        <div style="margin-top:1.5rem; font-size:.75rem; color:var(--text-light);">Unified REST API across all layers</div>
       </div>
     </div>
   </div>
@@ -325,7 +325,7 @@
     <div class="s-hd reveal">
       <span class="s-label">Market Positioning</span>
       <h2 class="s-title">Competitive Advantage</h2>
-      <p class="s-sub">iDT4GDC provides capabilities that leading proprietary solutions cannot match, particularly in carbon-awareness and open interoperability.</p>
+      <p class="s-sub">Positioning of iDT4GDC against the maturity levels of the Uptime Institute data centre management model, as analysed in the project proposal. Traditional tools sit at levels 1–2, mainstream DCIM at levels 2–3, AI add-on providers at levels 3–4; iDT4GDC targets levels 4–5.</p>
     </div>
     <div class="reveal" style="transition-delay:.1s; overflow-x:auto;">
       <table class="comp-table">
@@ -333,77 +333,19 @@
           <tr>
             <th>Capability</th>
             <th class="idt">iDT4GDC</th>
-            <th>IBM Maximo</th>
-            <th>Schneider EcoStruxure</th>
-            <th>Sunbird DCIM</th>
-            <th>EkkoSense</th>
-            <th>Siemens Building X</th>
+            <th>Traditional monitoring (levels 1–2)</th>
+            <th>Mainstream DCIM (levels 2–3)</th>
+            <th>AI add-on providers (levels 3–4)</th>
           </tr>
         </thead>
         <tbody>
-          <tr>
-            <td>Open-source core</td>
-            <td class="check">✓ Dual license</td>
-            <td class="cross">✗</td>
-            <td class="cross">✗</td>
-            <td class="cross">✗</td>
-            <td class="cross">✗</td>
-            <td class="cross">✗</td>
-          </tr>
-          <tr>
-            <td>Carbon-aware scheduling (CUE)</td>
-            <td class="check">✓ Native</td>
-            <td class="cross">✗</td>
-            <td class="partial">~ Partial</td>
-            <td class="cross">✗</td>
-            <td class="cross">✗</td>
-            <td class="partial">~ Partial</td>
-          </tr>
-          <tr>
-            <td>Real-time digital twin</td>
-            <td class="check">✓ Physics-based</td>
-            <td class="partial">~ Asset model</td>
-            <td class="partial">~ Facilities only</td>
-            <td class="partial">~ Monitoring</td>
-            <td class="partial">~ Thermal only</td>
-            <td class="partial">~ Facilities</td>
-          </tr>
-          <tr>
-            <td>Compute-layer integration</td>
-            <td class="check">✓ Full stack</td>
-            <td class="partial">~ Limited</td>
-            <td class="cross">✗ Facilities only</td>
-            <td class="partial">~ DCIM only</td>
-            <td class="cross">✗ Thermal only</td>
-            <td class="cross">✗ Facilities only</td>
-          </tr>
-          <tr>
-            <td>AI-driven workload scheduling</td>
-            <td class="check">✓ AI-driven</td>
-            <td class="cross">✗</td>
-            <td class="cross">✗</td>
-            <td class="cross">✗</td>
-            <td class="partial">~ Rule-based</td>
-            <td class="cross">✗</td>
-          </tr>
-          <tr>
-            <td>Cross-vendor open APIs</td>
-            <td class="check">✓ Open REST</td>
-            <td class="cross">✗ Proprietary</td>
-            <td class="cross">✗ Proprietary</td>
-            <td class="partial">~ Limited</td>
-            <td class="cross">✗ Proprietary</td>
-            <td class="cross">✗ Proprietary</td>
-          </tr>
-          <tr>
-            <td>Green energy forecasting</td>
-            <td class="check">✓ Advanced AI</td>
-            <td class="cross">✗</td>
-            <td class="cross">✗</td>
-            <td class="cross">✗</td>
-            <td class="cross">✗</td>
-            <td class="cross">✗</td>
-          </tr>
+          <tr><td>Monitoring and alarms</td><td class="check">✓</td><td class="check">✓</td><td class="check">✓</td><td class="check">✓</td></tr>
+          <tr><td>Integrated visualisation across facilities</td><td class="check">✓</td><td class="cross">✗</td><td class="check">✓</td><td class="check">✓</td></tr>
+          <tr><td>Simulation-based planning (digital twin)</td><td class="check">✓ ExaDigiT + OpenDCIM</td><td class="cross">✗</td><td class="partial">~ Partial</td><td class="check">✓</td></tr>
+          <tr><td>AI optimisation and prediction</td><td class="check">✓</td><td class="cross">✗</td><td class="cross">✗</td><td class="check">✓</td></tr>
+          <tr><td>Carbon-aware compute scheduling</td><td class="check">✓</td><td class="cross">✗</td><td class="cross">✗</td><td class="partial">~ Partial</td></tr>
+          <tr><td>Green energy and carbon forecasting</td><td class="check">✓</td><td class="cross">✗</td><td class="cross">✗</td><td class="partial">~ Partial</td></tr>
+          <tr><td>Open-source core</td><td class="check">✓ MIT (backend)</td><td class="cross">✗</td><td class="cross">✗</td><td class="cross">✗</td></tr>
         </tbody>
       </table>
     </div>
@@ -422,7 +364,7 @@
     <div class="footer-col"><h4>Resources</h4><ul><li><a href="achievements.html">Deliverables</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://itea4.org/project/idt4gdc.html" target="_blank" rel="noopener">ITEA4 Page ↗</a></li></ul></div>
   </div>
   <div class="footer-bottom">
-    <p class="footer-disclaimer">© 2026 iDT4GDC Consortium. Co-funded under EUREKA ITEA4 (SUS2022-042). Views expressed are those of the consortium and do not represent EUREKA or national funding agencies.</p>
+    <p class="footer-disclaimer">© 2026 iDT4GDC Consortium. iDT4GDC (SUS2022-042) is an ITEA4 project within the Eureka Clusters programme, funded nationally by TÜBİTAK (Türkiye) and UK Research and Innovation (United Kingdom). Project leader: Marco Tiemann (Innova Integra Ltd., United Kingdom). The views expressed are those of the consortium and do not represent Eureka, ITEA4 or the national funding agencies.</p>
     <span class="footer-id">iDT4GDC · SUS2022-042</span>
   </div>
 </footer>
